@@ -1,0 +1,10 @@
+[
+    {"name": "Auto", "title": "OU_AUTO: automatic output (USB > dongle > BLE, follows the cable)", "shortName": "Auto"},
+    {"name": "USB", "title": "OU_USB: type over USB", "shortName": "USB"},
+    {"name": "2.4G", "title": "OU_2P4G: type to the 2.4 GHz USB dongle", "shortName": "2.4G"},
+    {"name": "BT 1", "title": "BT_PRF1: BLE host 1", "shortName": "BT1"},
+    {"name": "BT 2", "title": "BT_PRF2: BLE host 2", "shortName": "BT2"},
+    {"name": "BT 3", "title": "BT_PRF3: BLE host 3", "shortName": "BT3"},
+    {"name": "BT\nClear", "title": "BT_UNPR: forget the host of the current profile (or the dongle, after 2.4G) and pair again", "shortName": "BTClr"},
+    {"name": "Power\nOff", "title": "NRF_OFF: power off now (System OFF once the keys are released; any key wakes the keyboard)", "shortName": "Off"}
+]

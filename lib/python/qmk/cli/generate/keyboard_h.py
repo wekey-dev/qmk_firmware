@@ -77,10 +77,13 @@ def _generate_keycodes(kb_info_json):
     lines.append('')
     lines.append('enum keyboard_keycodes {')
 
+    # nrf: QK_KB_0..7 are the platform's VIA names (platforms/nrf/nrf_keycodes.h)
+    first = 'QK_KB_8' if kb_info_json.get('platform_key') == 'nrf' else 'QK_KB_0'
+
     for index, item in enumerate(kb_info_json.get('keycodes')):
         key = item["key"]
         if index == 0:
-            lines.append(f'  {key} = QK_KB_0,')
+            lines.append(f'  {key} = {first},')
         else:
             lines.append(f'  {key},')
 
